@@ -35,4 +35,4 @@ Both are failure modes that don't cause an obvious error. Context pressure quiet
 
 ## How I used coding tools
 
-[Fill in after implementation]
+I used the cursor.ai for boilerplate and test.
